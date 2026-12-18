@@ -16,3 +16,5 @@ Run **Hiren's BootCD PE** inside a **GitHub Codespace** using **Docker**, **QEMU
    docker compose up -d
 ##
 Link https://littledummy445.github.io/hirens-bootcd-githubcodespaces/
+## Launch in GitHub Codespaces
+[Launch in Codespaces](https://codespaces.new)
